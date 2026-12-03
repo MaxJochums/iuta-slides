@@ -14,3 +14,6 @@ tmp/
 # Local backups and per-deck working backups
 backups/
 presentations/*/backup/
+
+# Local PDF exports (generated, not versioned)
+presentations/*/index.pdf
